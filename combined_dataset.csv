@@ -1,0 +1,101 @@
+Patient_ID,CYP2C9,VKORC1,CYP4F2,Age,Sex,Weight_kg,Height_cm,Ethnicity,Hypertension,Diabetes,Chronic_Kidney_Disease,Heart_Failure,Amiodarone,Antibiotics,Aspirin,Statins,Alcohol_Intake,Smoking_Status,Diet_VitK_Intake,Final_Stable_Dose_mg,INR_Stabilization_Days,Adverse_Event,Time_in_Therapeutic_Range_Pct
+P000001,*1/*3,A/G,C/C,64,F,88,194,Caucasian,0,0,0,0,0,0,1,0,Moderate,Non-smoker,Low,2.4,5,,66.8
+P000002,*1/*1,A/G,C/C,50,M,101,175,Other,1,0,0,0,0,0,0,1,Moderate,Non-smoker,Low,3.8,8,,72.4
+P000003,*1/*1,A/G,C/T,66,F,85,162,Asian,0,0,0,0,0,0,0,1,Heavy,Non-smoker,Medium,3.1,7,,58.0
+P000004,*1/*2,G/G,C/T,58,M,83,178,African American,1,0,0,0,0,0,0,0,Light,Non-smoker,Low,5.4,6,,77.9
+P000005,*1/*1,G/G,C/T,61,F,75,194,Caucasian,1,0,0,1,0,0,0,0,Light,Non-smoker,High,6.6,7,,70.6
+P000006,*1/*2,A/G,T/T,59,F,68,165,Caucasian,1,1,0,0,0,0,1,0,,Non-smoker,Medium,2.1,12,,56.1
+P000007,*1/*1,A/G,T/T,78,F,82,163,Caucasian,0,0,0,0,0,0,0,0,,Smoker,Low,2.9,9,,59.3
+P000008,*1/*2,A/G,C/C,67,F,70,165,Hispanic,0,0,0,0,0,0,0,0,Moderate,Non-smoker,Low,2.2,11,Bleeding,86.1
+P000009,*1/*2,A/G,C/C,65,F,80,161,Asian,0,0,0,1,0,0,1,0,,Non-smoker,Medium,2.3,8,,84.4
+P000010,*1/*1,A/G,C/C,68,F,85,167,Asian,0,0,0,0,1,0,0,1,Light,Non-smoker,High,2.5,7,Bleeding,61.2
+P000011,*3/*3,G/G,C/T,62,M,56,175,Caucasian,0,0,1,0,0,0,0,0,,Former Smoker,Low,1.4,7,,81.7
+P000012,*1/*1,A/A,C/C,57,M,67,168,Other,0,0,1,0,0,0,0,0,,Former Smoker,High,2.3,11,,63.0
+P000013,*1/*2,G/G,C/T,66,M,54,165,Hispanic,0,0,0,1,0,0,0,0,,Smoker,Low,4.2,5,Bleeding,70.4
+P000014,*1/*2,G/G,C/C,55,M,78,178,Caucasian,0,1,1,0,0,0,1,1,,Non-smoker,Low,4.0,10,,66.0
+P000015,*1/*1,G/G,T/T,72,M,79,184,Caucasian,0,0,0,0,0,0,0,0,Light,Non-smoker,Medium,4.5,4,,72.1
+P000016,*1/*3,A/G,C/C,72,F,80,168,Caucasian,0,0,0,1,0,0,0,1,Moderate,Former Smoker,Low,2.3,6,,71.9
+P000017,*1/*1,G/G,C/T,55,M,98,164,Caucasian,1,0,0,1,0,0,0,1,Light,Former Smoker,Low,6.0,7,,94.0
+P000018,*1/*2,G/G,C/C,56,M,90,161,African American,0,0,0,0,0,1,0,0,,Non-smoker,Medium,4.8,11,,74.7
+P000019,*1/*2,G/G,C/T,62,M,86,182,Caucasian,1,1,1,1,0,0,0,0,,Former Smoker,Low,3.7,2,,66.2
+P000020,*1/*1,G/G,C/C,83,M,68,166,Caucasian,0,0,0,0,0,0,1,0,Light,Non-smoker,High,4.4,10,Bleeding,63.5
+P000021,*1/*2,A/A,C/C,67,M,60,172,Asian,0,0,0,0,0,0,0,1,Light,Non-smoker,High,1.5,14,,66.4
+P000022,*1/*3,G/G,T/T,72,M,68,163,Caucasian,0,1,0,0,0,0,1,1,Light,Non-smoker,Medium,4.1,11,,61.7
+P000023,*1/*2,A/G,C/C,44,M,84,175,Caucasian,1,0,1,0,0,0,0,0,Moderate,Non-smoker,Medium,3.1,7,,75.9
+P000024,*1/*2,A/G,C/C,58,F,80,174,Caucasian,1,0,1,0,0,0,0,1,Heavy,Former Smoker,Medium,2.8,8,,78.8
+P000025,*1/*1,G/G,C/T,70,F,45,160,African American,1,0,0,0,0,0,0,0,,Smoker,Medium,5.6,9,,63.6
+P000026,*1/*3,A/G,C/C,81,M,79,170,Asian,0,0,0,0,0,0,1,0,Light,Former Smoker,Low,1.5,10,,77.6
+P000027,*1/*1,G/G,C/C,81,M,53,180,Caucasian,1,1,0,0,0,0,1,1,Moderate,Former Smoker,High,3.9,7,Bleeding,82.3
+P000028,*1/*1,A/G,C/T,71,F,88,158,African American,0,0,0,0,0,0,0,0,,Former Smoker,Medium,3.9,4,Clotting,68.8
+P000029,*1/*1,G/G,T/T,83,F,62,178,African American,1,0,0,0,0,0,1,0,Light,Former Smoker,Medium,6.8,6,,56.6
+P000030,*1/*1,G/G,T/T,87,F,87,171,Caucasian,0,0,1,0,0,0,0,0,Moderate,Non-smoker,High,4.9,7,,65.4
+P000031,*1/*3,A/G,C/T,66,M,65,176,Asian,0,0,0,0,0,0,1,0,,Non-smoker,High,1.9,7,,78.7
+P000032,*1/*1,G/G,C/T,75,M,88,169,Caucasian,0,0,0,0,0,0,0,1,Light,Non-smoker,Low,5.6,4,,87.7
+P000033,*2/*2,A/G,C/C,54,M,53,167,Caucasian,0,0,0,0,0,0,1,0,,Non-smoker,Low,1.4,7,,65.1
+P000034,*1/*2,A/G,C/C,83,F,72,175,Hispanic,1,0,0,1,0,0,1,0,,Non-smoker,Low,2.7,5,,61.7
+P000035,*1/*3,A/A,C/C,76,M,80,158,Other,1,0,1,1,0,0,1,0,,Non-smoker,Medium,1.3,5,,74.5
+P000036,*1/*1,G/G,C/C,75,F,66,185,Hispanic,1,0,0,0,0,0,0,1,,Non-smoker,Medium,4.6,12,,80.0
+P000037,*1/*1,G/G,C/C,67,F,78,156,Caucasian,1,1,0,0,1,0,1,0,Light,Non-smoker,Medium,4.1,3,,84.2
+P000038,*1/*2,A/A,C/C,78,F,57,153,Caucasian,0,0,0,0,0,0,0,0,,Former Smoker,High,2.1,11,,59.6
+P000039,*1/*1,A/A,C/C,77,F,83,173,Asian,0,0,1,0,0,0,0,0,Light,Former Smoker,Medium,2.5,9,,66.2
+P000040,*1/*1,G/G,C/C,58,F,65,152,Caucasian,1,0,0,0,1,0,0,0,Light,Former Smoker,Low,3.8,2,,93.5
+P000041,*1/*2,G/G,C/C,70,F,58,162,Caucasian,0,0,1,0,0,0,0,0,Light,Non-smoker,Low,4.0,5,,76.5
+P000042,*1/*2,G/G,C/C,72,M,72,180,African American,0,1,0,0,0,1,1,0,Light,Former Smoker,Low,5.0,7,Bleeding,87.0
+P000043,*1/*1,A/G,C/T,64,F,71,164,Caucasian,1,0,0,0,0,0,0,1,,Non-smoker,Medium,3.5,9,,72.7
+P000044,*1/*3,A/G,C/C,80,M,75,160,Hispanic,0,0,0,0,0,0,0,1,,Former Smoker,Medium,1.5,6,,77.5
+P000045,*1/*1,G/G,C/T,87,M,83,158,Caucasian,1,0,0,0,0,0,0,1,,Smoker,Low,5.3,2,,74.3
+P000046,*1/*2,A/G,C/C,80,M,72,166,Asian,1,0,0,0,0,0,1,0,Heavy,Non-smoker,Medium,1.6,11,Clotting,53.1
+P000047,*1/*1,G/G,C/C,58,M,90,181,Caucasian,0,1,0,0,0,0,1,0,Light,Smoker,Medium,7.2,9,Bleeding,58.9
+P000048,*1/*1,G/G,C/C,68,F,74,164,African American,0,0,0,0,0,0,0,0,,Non-smoker,High,6.1,8,,84.1
+P000049,*1/*2,G/G,C/T,62,M,63,164,African American,1,0,0,0,0,0,0,0,,Smoker,High,6.2,8,,70.0
+P000050,*1/*3,G/G,C/C,64,F,62,158,Caucasian,0,1,1,0,1,0,1,0,Moderate,Non-smoker,High,2.3,4,,75.0
+P000051,*1/*1,G/G,C/C,63,F,109,164,Other,0,0,0,0,0,0,1,0,,Former Smoker,Medium,6.7,4,,66.1
+P000052,*1/*3,A/G,C/C,79,M,82,168,Asian,0,0,0,0,0,0,0,0,Heavy,Non-smoker,Medium,1.9,11,Clotting,51.2
+P000053,*1/*1,G/G,C/C,58,F,62,173,Hispanic,1,0,0,0,0,0,1,0,Light,Non-smoker,Low,4.6,7,,86.0
+P000054,*1/*3,A/G,C/C,60,M,82,178,Hispanic,0,0,0,0,0,0,1,0,,Non-smoker,High,1.9,7,,71.8
+P000055,*1/*1,A/G,C/C,69,M,115,159,African American,0,0,0,1,1,0,0,0,Moderate,Non-smoker,Medium,2.6,10,,76.5
+P000056,*1/*3,A/G,C/T,86,M,91,181,Hispanic,0,0,0,0,0,0,1,0,Moderate,Former Smoker,Medium,2.0,5,,62.0
+P000057,*1/*1,A/G,C/T,82,M,83,161,Caucasian,0,1,0,0,1,0,1,0,,Non-smoker,Low,2.0,10,Clotting,63.9
+P000058,*1/*1,A/G,C/C,73,F,59,165,Caucasian,0,0,0,0,0,0,0,0,Moderate,Non-smoker,Medium,4.3,7,,42.3
+P000059,*1/*1,G/G,T/T,59,F,102,177,Caucasian,1,0,0,0,0,0,0,0,Heavy,Smoker,Medium,5.5,4,,79.2
+P000060,*1/*1,G/G,C/T,72,M,89,183,Caucasian,0,0,0,0,0,0,0,0,Light,Former Smoker,Low,4.9,7,,67.5
+P000061,*1/*1,A/A,C/C,78,M,67,191,Caucasian,0,0,1,0,0,0,1,1,Heavy,Non-smoker,Low,2.2,7,,65.5
+P000062,*1/*1,G/G,C/C,81,M,56,170,Caucasian,1,0,0,0,1,0,1,0,,Non-smoker,Low,2.9,8,,67.8
+P000063,*1/*3,G/G,C/C,81,F,46,156,Hispanic,0,1,0,0,0,1,0,0,,Non-smoker,Medium,2.8,10,,71.6
+P000064,*1/*1,G/G,C/C,82,F,45,167,Caucasian,1,1,0,1,0,0,1,0,Moderate,Non-smoker,Low,4.2,14,,75.3
+P000065,*2/*2,A/G,C/C,76,M,52,167,Caucasian,1,0,0,0,0,0,0,0,Moderate,Non-smoker,Low,1.3,14,,91.9
+P000066,*1/*1,G/G,C/T,73,M,96,163,African American,0,1,0,0,1,1,0,0,,Non-smoker,Low,4.4,6,,50.9
+P000067,*3/*3,G/G,C/C,74,M,70,154,Caucasian,0,1,0,0,0,0,0,0,,Smoker,Low,1.4,9,,59.0
+P000068,*3/*3,A/G,C/C,83,M,71,150,Hispanic,0,0,0,1,0,0,0,0,Moderate,Non-smoker,High,1.0,10,,87.7
+P000069,*1/*1,A/A,T/T,74,M,96,163,Caucasian,1,0,0,0,0,0,0,0,Moderate,Former Smoker,Low,2.1,6,,57.4
+P000070,*2/*3,G/G,C/C,60,F,71,172,Other,1,0,0,0,0,0,0,0,Moderate,Non-smoker,High,1.8,12,,71.1
+P000071,*2/*2,A/G,C/T,76,F,74,160,Asian,0,0,1,0,1,0,0,0,Moderate,Non-smoker,Medium,1.0,1,,69.1
+P000072,*1/*1,A/A,C/C,56,M,51,187,Caucasian,0,0,1,0,1,1,1,0,Heavy,Non-smoker,Medium,1.9,8,,64.8
+P000073,*2/*3,G/G,C/C,68,F,59,187,Caucasian,1,0,0,0,0,0,1,0,Light,Non-smoker,Medium,2.0,6,,71.7
+P000074,*1/*1,G/G,C/C,56,M,85,168,Hispanic,0,0,1,1,0,0,0,0,Moderate,Non-smoker,Medium,5.8,6,,64.3
+P000075,*1/*1,G/G,C/C,79,F,79,176,Asian,0,0,1,0,0,0,1,0,Moderate,Non-smoker,Low,3.8,5,,65.5
+P000076,*1/*2,A/G,T/T,72,M,83,167,Asian,0,0,0,1,0,0,0,0,,Non-smoker,Medium,3.3,13,Clotting,62.3
+P000077,*1/*1,A/G,C/T,77,F,62,185,Asian,0,0,0,0,0,0,0,1,,Former Smoker,Low,1.8,11,,66.0
+P000078,*1/*1,A/G,C/C,74,M,81,171,Caucasian,1,1,0,0,0,0,1,1,Light,Former Smoker,Medium,2.6,5,,62.7
+P000079,*2/*3,A/G,C/T,64,F,69,178,Caucasian,0,0,0,1,0,0,1,0,Light,Non-smoker,Medium,1.3,5,,65.4
+P000080,*3/*3,A/G,C/T,73,F,68,171,Caucasian,0,0,0,0,0,0,1,0,Light,Non-smoker,High,1.0,2,,70.2
+P000081,*1/*3,A/G,C/T,69,M,89,168,Hispanic,1,1,0,0,0,0,0,0,,Non-smoker,Low,1.8,8,,82.1
+P000082,*1/*2,A/A,C/C,70,M,75,172,Asian,1,0,0,1,0,0,0,1,Light,Non-smoker,High,1.6,7,,73.1
+P000083,*2/*3,G/G,C/C,72,M,86,150,Caucasian,1,0,0,0,0,0,0,0,Moderate,Former Smoker,Medium,2.3,12,,75.1
+P000084,*1/*1,G/G,T/T,66,F,51,164,Caucasian,0,0,0,0,0,0,1,0,,Former Smoker,Low,4.3,5,,63.8
+P000085,*2/*3,G/G,C/T,65,F,63,179,Caucasian,1,0,0,0,0,0,1,0,Moderate,Non-smoker,Medium,2.0,9,,87.5
+P000086,*1/*1,A/G,T/T,62,M,72,158,Caucasian,0,1,0,1,1,1,1,0,,Non-smoker,High,1.8,7,Bleeding,43.6
+P000087,*2/*2,A/G,C/C,72,F,82,168,Asian,0,0,1,1,0,0,0,0,Moderate,Non-smoker,High,1.3,12,,53.0
+P000088,*1/*3,A/G,T/T,62,F,68,177,Asian,0,1,0,0,0,0,0,1,Light,Non-smoker,Low,1.5,4,,78.6
+P000089,*2/*3,A/A,T/T,73,M,92,158,Hispanic,0,0,0,0,1,0,1,1,,Former Smoker,Low,1.0,8,,65.1
+P000090,*1/*3,G/G,C/C,75,F,84,171,African American,1,0,1,0,0,0,0,0,,Non-smoker,Low,3.6,7,,87.3
+P000091,*2/*2,G/G,C/C,89,M,64,173,Caucasian,0,0,0,0,0,0,0,1,,Non-smoker,Medium,2.2,6,,55.7
+P000092,*1/*3,A/A,C/T,75,F,86,184,Asian,0,0,0,0,0,0,0,0,,Smoker,Medium,1.2,10,,87.0
+P000093,*1/*3,A/G,C/T,52,F,56,160,Asian,0,0,1,0,0,0,0,0,Moderate,Non-smoker,Medium,2.1,9,,74.4
+P000094,*1/*2,G/G,C/C,73,M,68,164,African American,1,0,0,0,0,1,1,0,Moderate,Non-smoker,Medium,3.4,8,,48.2
+P000095,*1/*1,A/G,C/C,79,M,57,164,Asian,0,0,1,1,0,0,0,0,Moderate,Smoker,Medium,2.7,9,Clotting,80.7
+P000096,*1/*1,G/G,C/C,63,M,54,163,African American,0,0,0,0,1,0,0,0,,Former Smoker,Low,4.8,6,,69.6
+P000097,*1/*1,G/G,C/C,76,M,54,176,African American,0,0,0,0,0,0,0,0,,Former Smoker,Medium,4.9,12,,85.4
+P000098,*2/*2,A/A,C/C,72,F,45,177,Caucasian,1,0,0,0,0,0,0,0,Moderate,Non-smoker,Low,1.1,9,,57.8
+P000099,*1/*1,G/G,C/C,81,F,88,173,Caucasian,1,0,0,0,0,0,0,0,Light,Non-smoker,High,4.9,10,,76.4
+P000100,*3/*3,G/G,C/C,74,F,72,165,Caucasian,1,0,1,1,1,0,1,0,Light,Non-smoker,High,1.0,7,,76.3

@@ -1,0 +1,48 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ company_name }} - Warfarin Dose Predictor</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <h1><i class="fa fa-heartbeat"></i> {{ company_name }} - Warfarin Dose Predictor</h1>
+    {% if error_message %}
+    <div class="error">⚠️ {{ error_message }}</div>
+    {% endif %}
+    <form method="POST">
+        {% for col in columns %}
+        <div class="form-group">
+            <label><i class="fa fa-list"></i> {{ col }}</label>
+            {% if col in dropdown_options %}
+            <select name="{{ col }}" required>
+                <option value="">--Select--</option>
+                {% for option in dropdown_options[col] %}
+                <option value="{{ option }}">{{ option }}</option>
+                {% endfor %}
+            </select>
+            {% else %}
+            <input type="number" name="{{ col }}" step="any" required>
+            {% endif %}
+        </div>
+        {% endfor %}
+        <button type="submit"><i class="fa fa-play"></i> Predict Dose</button>
+    </form>
+
+    {% if predicted_dose is not none %}
+    <div class="prediction">
+        💊 Predicted Dose: <strong>{{ predicted_dose }} mg</strong>
+        <p>This is a recommended dose. Please monitor the patient and consult a clinician if needed.</p>
+    </div>
+    {% endif %}
+</div>
+</body>
+</html>
+
